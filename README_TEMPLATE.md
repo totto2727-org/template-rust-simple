@@ -24,7 +24,7 @@ Replace this output.
 
 ## Setup
 
-Document only the delivery paths supported by the completed command. Applications should include a one-shot invocation, a persistent installation, and a declarative Nix configuration when available. Libraries should document only their dependency-add command.
+Choose one method. Remove unsupported paths before publishing.
 
 ### Run without installing
 
@@ -90,5 +90,3 @@ For project structure and development commands, see [AGENTS.md](./AGENTS.md).
 ## License
 
 [MIT](./LICENSE)
-
-_This README was generated from the [share-artifact skill](https://raw.githubusercontent.com/totto2727-org/agent/refs/heads/main/plugins/totto2727-coding/skills/share-artifact/SKILL.md) and [README template](https://raw.githubusercontent.com/totto2727-org/agent/refs/heads/main/plugins/totto2727-coding/skills/share-artifact/readme/template.md)._
